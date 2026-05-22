@@ -1,5 +1,4 @@
 *.csv
-parquet_gzip/
 parquet_snappy/
 parquet_uncompressed/
 .ipynb_checkpoints/
